@@ -1,0 +1,46 @@
+{
+  "name": "twiggy-genie",
+  "version": "1.0.0",
+  "description": "AI-powered food ordering agent with PostgreSQL, MCP, and React",
+  "main": "dist/src/index.js",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "dev:web": "vite --config web/vite.config.ts --host 0.0.0.0",
+    "build": "tsc",
+    "build:web": "vite build --config web/vite.config.ts",
+    "start": "node dist/src/index.js",
+    "import:data": "tsx scripts/import-dataset.ts",
+    "evaluate": "tsx scripts/evaluate.ts",
+    "test": "tsx --test tests/*.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "pg": "^8.23.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.6.12",
+    "@types/pg": "^8.23.1",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6"
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true
+  }
+}
